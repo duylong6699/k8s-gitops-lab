@@ -1,4 +1,6 @@
 replicaCount: 1
+image:
+  tag: "9.99"
 message: "DEV - phien ban 2"
 color: "#17764a"
 service:
