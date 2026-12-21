@@ -1,0 +1,8 @@
+replicaCount: 3
+message: "Moi truong PROD"
+color: "#b3261e"
+service:
+  nodePort: 30093
+ingress:
+  enabled: false
+  host: prod.myapp.local

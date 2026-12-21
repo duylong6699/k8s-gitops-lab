@@ -1,0 +1,2 @@
+Da cai {{ .Release.Name }} (chart {{ .Chart.Version }}).
+Truy cap: http://IP-cua-node:{{ .Values.service.nodePort }}

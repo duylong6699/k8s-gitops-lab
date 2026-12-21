@@ -1,0 +1,8 @@
+replicaCount: 1
+message: "Moi truong DEV"
+color: "#17764a"
+service:
+  nodePort: 30092
+ingress:
+  enabled: false
+  host: dev.myapp.local

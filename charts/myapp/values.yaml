@@ -1,0 +1,19 @@
+replicaCount: 2
+image:
+  repository: nginx
+  tag: "1.27"
+message: "Xin chao tu Helm!"
+color: "#0b5d7a"
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30090
+ingress:
+  enabled: false
+  host: myapp.local
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    memory: 128Mi
