@@ -1,5 +1,5 @@
 replicaCount: 1
-message: "Moi truong DEV"
+message: "DEV - phien ban 2"
 color: "#17764a"
 service:
   nodePort: 30092
