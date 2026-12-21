@@ -4,5 +4,5 @@ color: "#17764a"
 service:
   nodePort: 30092
 ingress:
-  enabled: true
+  enabled: false
   host: dev.myapp.local
